@@ -26,6 +26,12 @@ export const AppConstants = {
     CLASSIFICATION_OUTPUT_CONTAINER: "classification-output",
     PROMPT_CONTAINER: "prompts",
   },
+  RETRY: {
+    PAGE_LOAD_MAX_ATTEMPTS: 3,
+    PAGE_LOAD_INITIAL_DELAY_MS: 1000,
+    PAGE_LOAD_BACKOFF_FACTOR: 2,
+    PAGE_LOAD_MAX_DELAY_MS: 10000,
+  },
   HTTP: {
     CONTENT_TYPE: "Content-Type",
     APPLICATION_JSON: "application/json",
