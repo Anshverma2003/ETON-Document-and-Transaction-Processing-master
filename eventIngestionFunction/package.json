@@ -1,0 +1,31 @@
+{
+  "name": "eton-event-ingestion-function",
+  "version": "1.0.0",
+  "description": "Azure Function App — receives SharePoint webhook events and enqueues to Service Bus",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "prestart": "npm run build",
+    "start": "func start",
+    "dev": "npm run build && func start",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@azure/data-tables": "^13.3.2",
+    "@azure/functions": "^4.5.0",
+    "@azure/identity": "^4.4.1",
+    "@azure/keyvault-secrets": "^4.8.0",
+    "@azure/service-bus": "^7.9.5",
+    "p-limit": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "@vitest/coverage-v8": "^4.1.9",
+    "azure-functions-core-tools": "^4.x",
+    "typescript": "^5.3.3",
+    "vitest": "^4.1.9"
+  }
+}
